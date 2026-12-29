@@ -25,6 +25,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [0917-reverse-only-letters](https://github.com/Monisha-AK/LeetCode/tree/master/0917-reverse-only-letters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Monisha-AK/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3813-vowel-consonant-score](https://github.com/Monisha-AK/LeetCode/tree/master/3813-vowel-consonant-score) |
+| [3894-traffic-signal-color](https://github.com/Monisha-AK/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -121,6 +122,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Monisha-AK/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Monisha-AK/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Monisha-AK/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/Monisha-AK/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -175,6 +177,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [1688-count-of-matches-in-tournament](https://github.com/Monisha-AK/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Monisha-AK/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3701-compute-alternating-sum](https://github.com/Monisha-AK/LeetCode/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/Monisha-AK/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
