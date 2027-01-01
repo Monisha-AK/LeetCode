@@ -23,6 +23,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [0796-rotate-string](https://github.com/Monisha-AK/LeetCode/tree/master/0796-rotate-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Monisha-AK/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/Monisha-AK/LeetCode/tree/master/0917-reverse-only-letters) |
+| [1859-sorting-the-sentence](https://github.com/Monisha-AK/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Monisha-AK/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3813-vowel-consonant-score](https://github.com/Monisha-AK/LeetCode/tree/master/3813-vowel-consonant-score) |
 | [3894-traffic-signal-color](https://github.com/Monisha-AK/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -165,6 +166,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [1051-height-checker](https://github.com/Monisha-AK/LeetCode/tree/master/1051-height-checker) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Monisha-AK/LeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Monisha-AK/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1859-sorting-the-sentence](https://github.com/Monisha-AK/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Monisha-AK/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Monisha-AK/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Monisha-AK/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -282,4 +284,8 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Monisha-AK/LeetCode/tree/master/0191-number-of-1-bits) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/Monisha-AK/LeetCode/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
