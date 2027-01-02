@@ -23,6 +23,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [0796-rotate-string](https://github.com/Monisha-AK/LeetCode/tree/master/0796-rotate-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Monisha-AK/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/Monisha-AK/LeetCode/tree/master/0917-reverse-only-letters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Monisha-AK/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1859-sorting-the-sentence](https://github.com/Monisha-AK/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Monisha-AK/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3813-vowel-consonant-score](https://github.com/Monisha-AK/LeetCode/tree/master/3813-vowel-consonant-score) |
@@ -232,6 +233,7 @@ LeetCode : (https://leetcode.com/u/Monisha__04/)
 | [0884-uncommon-words-from-two-sentences](https://github.com/Monisha-AK/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1512-number-of-good-pairs](https://github.com/Monisha-AK/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Monisha-AK/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Monisha-AK/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Monisha-AK/LeetCode/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Monisha-AK/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Monisha-AK/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
